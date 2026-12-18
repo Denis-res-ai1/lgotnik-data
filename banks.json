@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18",
+  "disclaimer": "Ориентировочные условия флагманских карт по открытым источникам (сайты банков, Банки.ру, Сравни, Финуслуги, Bankiros) на декабрь 2026. Условия конкретного договора могут отличаться — сверяйтесь с тарифом и приложением банка.",
+  "app": {
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0",
+    "downloadUrl": "",
+    "notes": ""
+  },
+  "defaults": {
+    "graceDays": {
+      "purchase": 100,
+      "refi": 100,
+      "cash": 100
+    },
+    "minPaymentPercent": 3.0,
+    "minPaymentMin": 300,
+    "rates": {
+      "purchase": 39.9,
+      "refi": 39.9,
+      "cash": 49.9
+    },
+    "penaltyRate": 20.0,
+    "fixedPenalty": 0,
+    "refiDocsCheckDay": 41
+  },
+  "banks": [
+    {
+      "id": "alfa",
+      "name": "Альфа-Банк",
+      "card": "Кредитная карта «60 дней без % на всё»",
+      "color": "#EF3124",
+      "graceDays": {
+        "purchase": 60,
+        "refi": 150,
+        "cash": 60
+      },
+      "minPaymentPercent": 3.0,
+      "minPaymentMin": 300,
+      "rates": {
+        "purchase": 39.99,
+        "refi": 39.99,
+        "cash": 49.99
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Базовый льготный период 60 дней, можно продлить до 100–150 дней услугой продления. На погашение карт других банков — до 150 дней. Минимальный платёж 3–10% долга, на оплату даётся 20 дней.",
+      "source": "https://alfabank.ru/get-money/credit-cards/dlya-snyatiya-nalichnyx/"
+    },
+    {
+      "id": "otp",
+      "name": "ОТП Банк",
+      "card": "Кредитная карта «120 дней без %»",
+      "color": "#52AE30",
+      "graceDays": {
+        "purchase": 120,
+        "refi": 120,
+        "cash": 120
+      },
+      "minPaymentPercent": 5.0,
+      "minPaymentMin": 500,
+      "rates": {
+        "purchase": 34.9,
+        "refi": 34.9,
+        "cash": 49.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Льготный период до 120 дней. Минимальный платёж 2–5% долга (не менее 500 ₽) в зависимости от карты.",
+      "source": "https://bankiros.ru/bank/otpbank/credit-cards"
+    },
+    {
+      "id": "raiffeisen",
+      "name": "Райффайзен Банк",
+      "card": "Кредитная карта «110 дней без %»",
+      "color": "#FEE600",
+      "graceDays": {
+        "purchase": 110,
+        "refi": 110,
+        "cash": 110
+      },
+      "minPaymentPercent": 3.0,
+      "minPaymentMin": 300,
+      "rates": {
+        "purchase": 34.9,
+        "refi": 34.9,
+        "cash": 39.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Льготный период до 110 дней, на снятие и переводы — до 50 000 ₽ в месяц. Новые карты сейчас практически не выпускаются — проверьте условия своего договора.",
+      "source": "https://www.banki.ru/news/daytheme/?id=10977643"
+    },
+    {
+      "id": "rsb",
+      "name": "Русский Стандарт",
+      "card": "Кредитная карта «Мир 100+»",
+      "color": "#1F3E8C",
+      "graceDays": {
+        "purchase": 100,
+        "refi": 100,
+        "cash": 100
+      },
+      "minPaymentPercent": 2.0,
+      "minPaymentMin": 300,
+      "rates": {
+        "purchase": 33.9,
+        "refi": 33.9,
+        "cash": 49.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Льготный период до 100 дней, минимальный платёж 2% основного долга.",
+      "source": "https://bankiros.ru/bank/rsb/credit-cards"
+    },
+    {
+      "id": "vtb",
+      "name": "ВТБ",
+      "card": "Кредитная «Карта возможностей»",
+      "color": "#0A2896",
+      "graceDays": {
+        "purchase": 110,
+        "refi": 200,
+        "cash": 110
+      },
+      "minPaymentPercent": 3.0,
+      "minPaymentMin": 100,
+      "rates": {
+        "purchase": 49.9,
+        "refi": 49.9,
+        "cash": 49.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "До 110 дней на покупки, до 200 дней на погашение карт других банков (отсчёт с 1-го числа месяца заключения договора). Ставка вне льготы 49,9–69,9%.",
+      "source": "https://www.vtb.ru/personal/karty/kreditnye/bez-procentov/"
+    },
+    {
+      "id": "gazprom",
+      "name": "Газпромбанк",
+      "card": "Кредитная карта «До 120 дней»",
+      "color": "#0055A6",
+      "graceDays": {
+        "purchase": 120,
+        "refi": 120,
+        "cash": 120
+      },
+      "minPaymentPercent": 3.0,
+      "minPaymentMin": 500,
+      "rates": {
+        "purchase": 59.99,
+        "refi": 59.99,
+        "cash": 59.99
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Приветственный льготный период до 120 дней. Минимальный платёж около 3% (в первый период может быть выше).",
+      "source": "https://finuslugi.ru/kreditnye_karty/gazprombank_do_120_dnej"
+    },
+    {
+      "id": "mkb",
+      "name": "МКБ",
+      "card": "Кредитная карта «Можно больше»",
+      "color": "#AE1F23",
+      "graceDays": {
+        "purchase": 123,
+        "refi": 123,
+        "cash": 123
+      },
+      "minPaymentPercent": 2.0,
+      "minPaymentMin": 300,
+      "rates": {
+        "purchase": 58.9,
+        "refi": 58.9,
+        "cash": 58.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Льготный период до 123 дней, минимальный платёж 2%. Обслуживание 790 ₽ в год.",
+      "source": "https://www.sravni.ru/karty/bank/moskovskij-kreditnyj-bank/"
+    },
+    {
+      "id": "sber",
+      "name": "Сбербанк",
+      "card": "Кредитная СберКарта",
+      "color": "#21A038",
+      "graceDays": {
+        "purchase": 120,
+        "refi": 120,
+        "cash": 0
+      },
+      "minPaymentPercent": 3.0,
+      "minPaymentMin": 150,
+      "rates": {
+        "purchase": 49.8,
+        "refi": 49.8,
+        "cash": 49.8
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "До 120 дней только на безналичные покупки; на снятие наличных, переводы и СБП льгота не действует. Для каждой следующей покупки льготный срок короче.",
+      "source": "https://finuslugi.ru/navigator/kredity/stat_sberkarta-usloviya-i-podvodnye-kamni"
+    },
+    {
+      "id": "ozon",
+      "name": "Озон Банк",
+      "card": "Кредитная карта Ozon Банка",
+      "color": "#005BFF",
+      "graceDays": {
+        "purchase": 140,
+        "refi": 140,
+        "cash": 140
+      },
+      "minPaymentPercent": 4.0,
+      "minPaymentMin": 400,
+      "rates": {
+        "purchase": 39.9,
+        "refi": 39.9,
+        "cash": 39.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Льготный период до 140 дней (в части источников — до 80 дней, зависит от тарифа). Минимальный платёж 4%, не менее 400 ₽. Ставка 29,9–62,4%.",
+      "source": "https://finuslugi.ru/kreditnye_karty/ozon_bank_ozon"
+    },
+    {
+      "id": "tbank",
+      "name": "Т-Банк",
+      "card": "Кредитная карта «Платинум»",
+      "color": "#FFDD2D",
+      "graceDays": {
+        "purchase": 55,
+        "refi": 120,
+        "cash": 0
+      },
+      "minPaymentPercent": 8.0,
+      "minPaymentMin": 600,
+      "rates": {
+        "purchase": 34.9,
+        "refi": 34.9,
+        "cash": 49.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "До 55 дней на покупки (расчётный период + 25 дней до платежа), до 120 дней на погашение кредитов других банков (до 180 с подпиской Pro). На наличные льгота не действует. Минимальный платёж индивидуальный, до 14%, не менее 600 ₽.",
+      "source": "https://www.tbank.ru/cards/credit-cards/platinum/tariffs/"
+    },
+    {
+      "id": "uralsib",
+      "name": "Уралсиб",
+      "card": "Кредитная карта «120 дней на максимум»",
+      "color": "#00A0E3",
+      "graceDays": {
+        "purchase": 120,
+        "refi": 120,
+        "cash": 120
+      },
+      "minPaymentPercent": 3.0,
+      "minPaymentMin": 300,
+      "rates": {
+        "purchase": 34.9,
+        "refi": 34.9,
+        "cash": 34.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "До 120 дней на покупки, для покупок в следующих месяцах срок короче. Минимальный платёж 3%, не менее 300 ₽. Ставка 34,9–99,9%.",
+      "source": "https://www.banki.ru/news/daytheme/?id=10979797"
+    },
+    {
+      "id": "mts",
+      "name": "МТС Деньги",
+      "card": "Кредитная карта МТС Банка",
+      "color": "#E30611",
+      "graceDays": {
+        "purchase": 100,
+        "refi": 100,
+        "cash": 100
+      },
+      "minPaymentPercent": 5.0,
+      "minPaymentMin": 500,
+      "rates": {
+        "purchase": 39.9,
+        "refi": 39.9,
+        "cash": 49.9
+      },
+      "penaltyRate": 20.0,
+      "fixedPenalty": 0,
+      "note": "Условия сильно зависят от карты: у «МТС Деньги Zero» вместо процентов ежедневная плата за пользование кредитом, у «Weekend» льготный период около 51 дня. Обязательно проверьте и исправьте значения под свою карту.",
+      "source": "https://www.sravni.ru/bank/mts-bank/karty"
+    }
+  ]
+}
