@@ -3,11 +3,11 @@
   "updated": "2026-12-18",
   "disclaimer": "Ориентировочные условия флагманских карт по открытым источникам (сайты банков, Банки.ру, Сравни, Финуслуги, Bankiros) на декабрь 2026. Условия конкретного договора могут отличаться — сверяйтесь с тарифом и приложением банка.",
   "app": {
-    "latestVersionCode": 7,
-    "latestVersionName": "1.5",
-    "downloadUrl": "https://raw.githubusercontent.com/Denis-res-ai1/lgotnik-data/main/releases/Lgotnik-1.5.apk",
-    "sha256": "d2d98f1d8581bad94d6802bf22db996afc7e8e6d0c8bb272980e556798953270",
-    "notes": "Оценка последствий пропуска теперь показана как минимум, с подробной оговоркой. Новый способ установки обновлений."
+    "latestVersionCode": 8,
+    "latestVersionName": "1.5.1",
+    "downloadUrl": "https://raw.githubusercontent.com/Denis-res-ai1/lgotnik-data/main/releases/Lgotnik-1.5.1.apk",
+    "sha256": "e8184eb08aedddd4ac570437be67c1311ec88cf8fe2c32ac28317508c681d7b3",
+    "notes": "Оценка последствий пропуска — как минимум, с подробной оговоркой. Новый способ установки обновлений и журнал обновлений в настройках."
   },
   "defaults": {
     "graceDays": {
