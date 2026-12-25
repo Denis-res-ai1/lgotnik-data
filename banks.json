@@ -3,11 +3,11 @@
   "updated": "2026-12-18",
   "disclaimer": "Ориентировочные условия флагманских карт по открытым источникам (сайты банков, Банки.ру, Сравни, Финуслуги, Bankiros) на декабрь 2026. Условия конкретного договора могут отличаться — сверяйтесь с тарифом и приложением банка.",
   "app": {
-    "latestVersionCode": 11,
-    "latestVersionName": "1.8",
-    "downloadUrl": "https://raw.githubusercontent.com/Denis-res-ai1/lgotnik-data/main/releases/Lgotnik-1.8.apk",
-    "sha256": "fcededd807cf849b9a84b59f7c450eecd5e734ba5ee24bba947268d18e106df1",
-    "notes": "На главной появился переключатель «Ближайшие события | Мои карты»: список карт открывается одним нажатием, без прокрутки событий."
+    "latestVersionCode": 12,
+    "latestVersionName": "1.9",
+    "downloadUrl": "https://raw.githubusercontent.com/Denis-res-ai1/lgotnik-data/main/releases/Lgotnik-1.9.apk",
+    "sha256": "2ce49c49cce9842b6549a4e369815abba4d5e0e1f520d204905858e7665fea94",
+    "notes": "В списке «Мои карты» у карты с напоминанием теперь значок — треугольник с восклицательным знаком, и под названием текст ближайшего напоминания. Красный — срок в ближайшие 3 дня или уже прошёл, оранжевый — позже."
   },
   "defaults": {
     "graceDays": {
